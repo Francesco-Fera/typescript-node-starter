@@ -1,5 +1,5 @@
 {
-  "name": "typescript-starter",
+  "name": "typescript-node-starter",
   "version": "1.0.0",
   "main": "dist/index.js",
   "scripts": {
